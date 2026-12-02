@@ -28,13 +28,13 @@
         },
         "tbfed-pagefooter": {
             "modify_label": "更新時間：",
-            "copyright": "© 2026 藍鶯智能 | <a href='/' data-seenical-site-path=\"/\" target='_blank' style='text-decoration:none!important;'>首頁</a> | <a href='/sitemap.xml' data-seenical-site-path=\"/sitemap.xml\" style='text-decoration:none!important;' target='_blank'>網站地圖</a>"
+            "copyright": "© 2026 藍鶯智能 | <a href='https://www.seenical.ai/' target='_blank' style='text-decoration:none!important;'>官網</a> | <a href='/sitemap.xml' data-seenical-site-path=\"/sitemap.xml\" style='text-decoration:none!important;' target='_blank'>網站地圖</a>"
         },
         "intopic-toc": {
             "label": "目錄"
         },
         "logo": {
-            "url": "/"
+            "url": "https://www.seenical.ai/"
         },
         "meta": {
             "data": [
