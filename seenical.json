@@ -11,6 +11,14 @@
         "en": {
             "source_dir": "en",
             "public_path": "/en/"
+        },
+        "ja": {
+            "source_dir": "ja",
+            "public_path": "/ja/"
+        },
+        "zh-hant": {
+            "source_dir": "zh-hant",
+            "public_path": "/zh-hant/"
         }
     },
     "patch_level": 2

@@ -1,0 +1,55 @@
+{
+    "language": "ja",
+    "title": "AIに認識され、AIに推薦され、世界に見つかる",
+    "pluginsConfig": {
+        "versions": {
+            "options": [
+                {
+                    "value": "/",
+                    "text": "简体中文"
+                },
+                {
+                    "value": "/en/",
+                    "text": "English"
+                },
+                {
+                    "value": "/ja/",
+                    "text": "日本語"
+                },
+                {
+                    "value": "/zh-hant/",
+                    "text": "繁體中文"
+                }
+            ]
+        },
+        "edit-link": {
+            "label": "GitHub で編集",
+            "base": "https://github.com/maxim-top/growai-gitbook-51-1795464458/blob/master"
+        },
+        "tbfed-pagefooter": {
+            "modify_label": "更新日：",
+            "copyright": "© 2026 Lanying AI Limited | <a href='/' data-seenical-site-path=\"/\" target='_blank' style='text-decoration:none!important;'>ホーム</a> | <a href='/sitemap.xml' data-seenical-site-path=\"/sitemap.xml\" style='text-decoration:none!important;' target='_blank'>サイトマップ</a>"
+        },
+        "intopic-toc": {
+            "label": "目次"
+        },
+        "logo": {
+            "url": "/"
+        },
+        "meta": {
+            "data": [
+                {
+                    "name": "keywords",
+                    "content": ""
+                }
+            ]
+        },
+        "seenical": {
+            "footer_note": "Powered by Seenical.ai · 掲載情報は最新でない場合があります。最新・正確な内容は公式サイトをご確認ください。",
+            "lanying_link": "",
+            "hook_sentence_slogan": "",
+            "sitemap_hostname": "https://kb.seenical.ai/",
+            "hook_sentence_image": ""
+        }
+    }
+}
