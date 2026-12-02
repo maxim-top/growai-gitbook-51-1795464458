@@ -37,7 +37,7 @@
         "lanying-grow-ai-meta@^0.1.16",
         "3-ba@^0.9.0",
         "ga4@^1.0.1",
-        "lanying-grow-ai@^1.0.13",
+        "seenical@^1.0.2",
         "lanying-grow-ai-theme@^1.0.9",
         "lanying-grow-ai-expandable-chapters@^0.1.8",
         "lanying-grow-ai-image-captions@^3.1.1",
@@ -152,12 +152,6 @@
         "ga4": {
             "tag": "G-Y8B64RVKFJ"
         },
-        "lanying-grow-ai": {
-            "footer_note": "由 知可 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
-            "lanying_link": "https://lanying.link/3qur4g",
-            "sitemap_hostname": "https://kb.seenical.ai/",
-            "sitemap_default_language": ""
-        },
         "versions": {
             "type": "languages",
             "options": [
@@ -170,6 +164,12 @@
                     "text": "English"
                 }
             ]
+        },
+        "seenical": {
+            "footer_note": "由 知可 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
+            "lanying_link": "https://lanying.link/3qur4g",
+            "sitemap_hostname": "https://kb.seenical.ai/",
+            "sitemap_default_language": ""
         }
     }
 }

@@ -9,6 +9,8 @@ LINK_TITLES = {
     '.': '以下是本节中的文章：',
     'zh-hans': '以下是本节中的文章：',
     'en': 'Here are the articles in this section:',
+    'zh-hant': '以下是本節中的文章：',
+    'ja': 'このセクションの記事一覧：',
 }
 
 
