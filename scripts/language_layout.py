@@ -151,6 +151,8 @@ def finalize(source, destination, default, site_url, sitemap_url=None, layout=No
     keep_language_home = bool(layout and root_language and default != root_language)
     # A language namespace cannot absorb existing default-language content.
     for sibling in source.iterdir():
+        if layout and 'languages' in layout and sibling.name not in layout['languages']:
+            continue
         if root_language and sibling.is_dir() and sibling.name != root_language and (sibling / 'index.html').is_file():
             if (source / root_language / sibling.name).exists():
                 raise ValueError('language path already occupied: ' + sibling.name)
@@ -175,7 +177,11 @@ def finalize(source, destination, default, site_url, sitemap_url=None, layout=No
             continue
         new = mapped(old, root_language)
         if new in files:
-            raise ValueError('output collision: ' + new)
+            if item.suffix.lower() in ('.html', '.htm', '.xhtml', '.md', '.markdown', '.adoc', '.asciidoc'):
+                raise ValueError('page collision: ' + files[new] + ' and ' + old)
+            # The language-local file wins even if the shared file is visited last.
+            if old == new:
+                continue
         files[new] = old
     if layout:
         files['index.html'] = default + '/index.html'

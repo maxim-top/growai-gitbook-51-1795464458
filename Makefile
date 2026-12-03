@@ -2,9 +2,12 @@ GITBOOK ?= gitbook
 
 .PHONY: build serve refine package
 
-build:
-	$(GITBOOK) build
+build: build-native
 	$(MAKE) refine
+
+.PHONY: build-native
+build-native:
+	python3 scripts/build_languages.py $(GITBOOK)
 
 serve:
 	$(GITBOOK) serve --log=debug --debug --no-live
