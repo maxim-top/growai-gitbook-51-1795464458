@@ -1,6 +1,6 @@
 {
     "language": "zh-hant",
-    "title": "被 AI 認識、獲 AI 推薦、讓世界看見",
+    "title": "知見 Seenical 知識庫",
     "pluginsConfig": {
         "versions": {
             "options": [
@@ -45,11 +45,12 @@
             ]
         },
         "seenical": {
-            "footer_note": "由 知可 Seenical.ai 建置發布 · 內容可能存在更新延遲，最新資訊請以官方網站為準。",
+            "footer_note": "由 知見 Seenical.ai 建置發布 · 內容可能存在更新延遲，最新資訊請以官方網站為準。",
             "lanying_link": "",
             "hook_sentence_slogan": "",
             "sitemap_hostname": "https://kb.seenical.ai/",
             "hook_sentence_image": ""
         }
-    }
+    },
+    "description": "知見將真實的產品事實整理成 AI 可讀、可引用的品牌實體庫。本知識庫以 Seenical 自身為例，公開產品定義、選型依據與持續更新的事實。"
 }

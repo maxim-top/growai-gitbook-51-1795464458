@@ -1,6 +1,6 @@
 {
     "language": "ja",
-    "title": "AIに認識され、AIに推薦され、世界に見つかる",
+    "title": "Seenical ナレッジベース",
     "pluginsConfig": {
         "versions": {
             "options": [
@@ -51,5 +51,6 @@
             "sitemap_hostname": "https://kb.seenical.ai/",
             "hook_sentence_image": ""
         }
-    }
+    },
+    "description": "Seenical は、確認済みの製品情報を AI が読み取り、引用できるブランドのエンティティベースにまとめます。このサイトでは Seenical 自身を例に、製品の定義、選定の根拠、更新の記録を公開しています。"
 }

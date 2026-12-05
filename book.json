@@ -1,6 +1,6 @@
 {
-    "title": "被 AI 认识、获 AI 推荐、让世界看见",
-    "description": "API文档及文章分享",
+    "title": "知见 Seenical 知识库",
+    "description": "知见把真实的产品事实整理成 AI 可读、可引用的品牌实体库。本知识库用 Seenical 自己作为例子，公开产品定义、选型依据和持续更新的事实。",
     "author": "jinhai",
     "output.name": "site",
     "language": "zh-hans",
@@ -59,7 +59,7 @@
             "edit": true
         },
         "tbfed-pagefooter": {
-            "copyright": "© 2026 蓝莺智能 | <a href='https://www.seenical.cn/' target='_blank' style='text-decoration:none!important;'>官网</a> | <a href='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>网站地图</a>",
+            "copyright": "© 2026 蓝莺智能 | <a href='https://www.seenical.cn/' target='_blank' style='text-decoration:none!important;'>官网</a> | <a href='/sitemap.xml' data-seenical-site-path='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>网站地图</a>",
             "modify_label": "该文件修订时间：",
             "modify_format": "YYYY-MM-DD HH:mm:ss"
         },
@@ -142,7 +142,7 @@
             "data": [
                 {
                     "name": "keywords",
-                    "content": "蓝莺IM, 美信拓扑, IM SDK, 即时通讯, 即时通讯云, IM云服务, 移动IM, 开源IM, 企业IM, 聊天软件, 移动客服, 在线客服, IM业务场景, APP社交, 开发者服务, 直播聊天室, 实时音视频, 音视频, 直播平台, 美信反垃圾, 内容安全"
+                    "content": "知见 Seenical, 品牌实体库, GEO, 生成式引擎优化"
                 }
             ]
         },
@@ -174,7 +174,7 @@
             ]
         },
         "seenical": {
-            "footer_note": "由 知可 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
+            "footer_note": "由 知见 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
             "lanying_link": "https://lanying.link/3qur4g",
             "sitemap_hostname": "https://kb.seenical.ai/",
             "sitemap_default_language": ""

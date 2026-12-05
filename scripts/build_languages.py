@@ -8,6 +8,8 @@ import subprocess
 import sys
 import tempfile
 
+from catalog import add_headers, prepare_catalog
+
 
 def prepare_sources(source, book):
     source, book = source.resolve(), book.resolve()
@@ -34,12 +36,10 @@ def prepare_sources(source, book):
                                        'ls-files', '--others', '-z', '--exclude=node_modules',
                                        '--exclude=_layouts', *rules], cwd=book)
     tooling = {'Makefile', 'book.json', 'book.js', 'seenical.json', 'site-layout.json', 'scripts', 'tests',
-               'robots.txt', 'sitemap.xml', 'search_index.json', 'gitbook'}
+               'robots.txt', 'sitemap.xml', 'llms.txt', '_ontology', 'search_index.json', 'gitbook'}
     pages = {'.md', '.markdown', '.adoc', '.asciidoc', '.html', '.htm', '.xhtml'}
-    for name in os.fsdecode(listing).split('\0'):
-        if not name:
-            continue
-        path = Path(name)
+    listed = [Path(name) for name in os.fsdecode(listing).split('\0') if name]
+    for path in listed:
         top = path.parts[0]
         if top in languages or top in tooling or top.startswith('.') or path.suffix.lower() in pages:
             continue
@@ -53,7 +53,7 @@ def prepare_sources(source, book):
             if target.is_file():
                 # Expand the old template's import before moving a language to /.
                 # Only a publishable shared stylesheet can supply its contents.
-                if name == 'assets/styles/website.css':
+                if path.as_posix() == 'assets/styles/website.css':
                     relative = os.path.relpath(shared, target.parent)
                     first, _, custom = target.read_bytes().partition(b'\n')
                     if first.rstrip(b'\r') == f'@import url("{relative}");'.encode():
@@ -61,6 +61,10 @@ def prepare_sources(source, book):
                 continue
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(shared, target)
+
+    return {code: prepare_catalog(book / code, [p.relative_to(code) for p in listed
+                                                if p.parts[0] == code], code)
+            for code in languages}
 
 
 def main(command):
@@ -73,8 +77,9 @@ def main(command):
         command = [str(Path(command[0]).resolve()), *command[1:]]
     with tempfile.TemporaryDirectory(dir=work) as directory:
         book = Path(directory) / 'source'
-        prepare_sources(source, book)
+        catalogs = prepare_sources(source, book)
         subprocess.run([*command, 'build'], cwd=book, check=True)
+        add_headers(book, book / '_book', catalogs)
         output = source / '_book'
         previous = Path(directory) / 'previous'
         if output.is_symlink() or (output.exists() and not output.is_dir()):

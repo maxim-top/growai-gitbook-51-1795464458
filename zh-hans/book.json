@@ -1,6 +1,6 @@
 {
     "language": "zh-hans",
-    "title": "被 AI 认识、获 AI 推荐、让世界看见",
+    "title": "知见 Seenical 知识库",
     "pluginsConfig": {
         "versions": {
             "options": [
@@ -27,7 +27,7 @@
         },
         "tbfed-pagefooter": {
             "modify_label": "该文件修订时间：",
-            "copyright": "© 2026 蓝莺智能 | <a href='https://www.seenical.cn/' target='_blank' style='text-decoration:none!important;'>官网</a> | <a href='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>网站地图</a>"
+            "copyright": "© 2026 蓝莺智能 | <a href='https://www.seenical.cn/' target='_blank' style='text-decoration:none!important;'>官网</a> | <a href='/sitemap.xml' data-seenical-site-path='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>网站地图</a>"
         },
         "intopic-toc": {
             "label": "内容"
@@ -44,11 +44,12 @@
             ]
         },
         "seenical": {
-            "footer_note": "由 知可 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
+            "footer_note": "由 知见 Seenical.ai 构建发布 · 内容可能存在更新延迟，最新信息请以官网为准。",
             "lanying_link": "",
             "hook_sentence_slogan": "",
             "sitemap_hostname": "https://kb.seenical.ai/",
             "hook_sentence_image": ""
         }
-    }
+    },
+    "description": "知见把真实的产品事实整理成 AI 可读、可引用的品牌实体库。本知识库用 Seenical 自己作为例子，公开产品定义、选型依据和持续更新的事实。"
 }

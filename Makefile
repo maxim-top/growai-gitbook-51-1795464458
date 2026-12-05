@@ -9,11 +9,11 @@ build: build-native
 build-native:
 	python3 scripts/build_languages.py $(GITBOOK)
 
-serve:
-	$(GITBOOK) serve --log=debug --debug --no-live
+PORT ?= 4000
+serve: build
+	python3 -m http.server $(PORT) --bind 127.0.0.1 --directory .build/_book
 
 refine:
-	python3 scripts/subdirectory_summary.py --site-dir .
 	python3 scripts/language_layout.py
 
 package: build

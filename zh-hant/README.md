@@ -1,7 +1,5 @@
-# Seenical GitBook
+# 知見 Seenical 知識庫
 
-Seenical GitBook 是知見 Seenical 的網站範本，可用於發布產品文件、使用指南和常見問答。
+知見以自家的產品資料建立了這座品牌實體庫。你可以在這裡了解 Seenical 的功能、比較方案限制，並找到買家與 AI 都能引用的官方資料。
 
-## 快速開始
-
-登入[知見 Seenical](https://seenical.ai)，選擇產品，在「站點」中建立託管網站。將寫作計畫連結至該網站，即可產生並發布文章。
+[閱讀入門指南](getting-started.md) [前往官網](https://www.seenical.ai/)

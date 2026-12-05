@@ -1,6 +1,6 @@
 {
     "language": "en",
-    "title": "Known by AI. Recommended by AI. Seen by the world.",
+    "title": "Seenical Knowledge Base",
     "pluginsConfig": {
         "versions": {
             "options": [
@@ -28,7 +28,7 @@
         },
         "tbfed-pagefooter": {
             "modify_label": "Updated: ",
-            "copyright": "© 2026 Lanying AI Limited | <a href='https://www.seenical.ai/' target='_blank' style='text-decoration:none!important;'>Official Website</a> | <a href='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>Sitemap</a>"
+            "copyright": "© 2026 Lanying AI Limited | <a href='https://www.seenical.ai/' target='_blank' style='text-decoration:none!important;'>Official Website</a> | <a href='/sitemap.xml' data-seenical-site-path='/sitemap.xml' style='text-decoration:none!important;' target='_blank'>Sitemap</a>"
         },
         "intopic-toc": {
             "label": "Contents"
@@ -51,5 +51,6 @@
             "sitemap_hostname": "https://kb.seenical.ai/",
             "hook_sentence_image": ""
         }
-    }
+    },
+    "description": "Seenical turns verified product facts into a brand entity base that AI systems can read and cite. This knowledge base uses Seenical itself to document product definitions, buying decisions and changes over time."
 }

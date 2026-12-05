@@ -2,3 +2,7 @@ node_modules
 .DS_Store
 .vscode/
 _book
+
+.build/
+book.tar.gz
+__pycache__/
